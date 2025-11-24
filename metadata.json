@@ -1,0 +1,5 @@
+{
+  "name": "어메이징포스",
+  "description": "Android 스타일의 UI/UX를 갖춘 웹 기반 식당 포스 시스템입니다. 메뉴 관리, 주문 접수, 그리고 Gemini AI를 이용한 자동 메뉴 생성 기능을 제공합니다.",
+  "requestFramePermissions": []
+}
